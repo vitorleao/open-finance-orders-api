@@ -1,0 +1,8 @@
+.git
+.pytest_cache
+.venv
+__pycache__
+*.pyc
+db.sqlite3
+postgres_data
+open-finance-orders-context-latest.zip
